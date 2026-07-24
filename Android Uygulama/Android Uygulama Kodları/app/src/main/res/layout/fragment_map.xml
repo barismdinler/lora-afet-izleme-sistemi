@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#121212">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#2C3539"
+        app:title="Harita"
+        app:titleTextColor="#FFFFFF" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.google.android.gms.maps.MapView
+            android:id="@+id/mapView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <!-- Filtreleme ve Ayarlar Navbar -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardFilterNavbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_margin="8dp"
+            app:cardBackgroundColor="#1E1E1E"
+            app:cardCornerRadius="6dp"
+            app:strokeColor="#000000"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="12dp"
+                android:gravity="center_vertical">
+
+                <!-- Sol Taraf: Afet Türü ve Tarih -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <!-- Afet Türü Dropdown -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnAlertType"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:text="Afet Türü"
+                        android:textSize="12sp"
+                        android:textColor="#FFFFFF"
+                        app:icon="@drawable/ic_arrow_down"
+                        app:iconTint="#FFFFFF"
+                        app:iconSize="16dp"
+                        app:iconGravity="end"
+                        android:layout_marginEnd="8dp"
+                        app:backgroundTint="#404040"
+                        app:strokeColor="#606060"
+                        app:strokeWidth="1dp"
+                        app:cornerRadius="4dp"
+                        style="@style/Widget.Material3.Button.OutlinedButton" />
+
+                    <!-- Tarih Seçici Butonu -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnDateRange"
+                        android:layout_width="0dp"
+                        android:layout_height="40dp"
+                        android:layout_weight="1"
+                        android:text="Tarih"
+                        android:textSize="12sp"
+                        android:textColor="#FFFFFF"
+                        app:icon="@drawable/ic_arrow_down"
+                        app:iconTint="#FFFFFF"
+                        app:iconSize="18dp"
+                        app:iconGravity="end"
+                        android:layout_marginEnd="12dp"
+                        app:backgroundTint="#404040"
+                        app:strokeColor="#606060"
+                        app:strokeWidth="1dp"
+                        app:cornerRadius="4dp"
+                        style="@style/Widget.Material3.Button.OutlinedButton" />
+
+                </LinearLayout>
+
+                <com.google.android.material.checkbox.MaterialCheckBox
+                    android:id="@+id/checkboxAutoFocus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Oto"
+                    android:textSize="12sp"
+                    android:textColor="#FFFFFF"
+                    android:layoutDirection="rtl"
+                    android:layout_marginStart="8dp"
+                    android:checked="true"
+                    app:useMaterialThemeColors="false" />
+
+
+                <!-- Sağ Taraf: Harita Türü Icon Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMapType"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:padding="0dp"
+                    app:icon="@drawable/ic_maps"
+                    app:iconTint="#FFFFFF"
+                    app:iconSize="20dp"
+                    app:iconPadding="0dp"
+                    app:iconGravity="textStart"
+                    app:backgroundTint="#404040"
+                    app:strokeColor="#606060"
+                    app:strokeWidth="1dp"
+                    app:cornerRadius="4dp"
+                    style="@style/Widget.Material3.Button.OutlinedButton" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </FrameLayout>
+
+</LinearLayout>

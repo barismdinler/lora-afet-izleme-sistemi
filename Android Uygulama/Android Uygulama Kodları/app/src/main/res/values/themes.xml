@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AfetİzlemeSistemi" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/anthracite</item>
+
+    </style>
+    <color name="anthracite">#21282A</color>
+    <style name="Theme.AfetİzlemeSistemi" parent="Base.Theme.AfetİzlemeSistemi" />
+</resources>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardBaseStation"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="#2C3539">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvBaseStationId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Base Station"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/btnBaseStationOptions" />
+
+        <TextView
+            android:id="@+id/tvBaseStationDeviceId"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="#4b55l3"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvBaseStationId"
+            app:layout_constraintEnd_toStartOf="@id/btnBaseStationOptions" />
+
+        <TextView
+            android:id="@+id/tvConnectedUsers"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Bağlı Kullanıcı: 4"
+            android:textColor="#B0B0B0"
+            android:textSize="13sp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvBaseStationDeviceId"
+            app:layout_constraintEnd_toStartOf="@id/btnBaseStationOptions" />
+
+        <TextView
+            android:id="@+id/tvConnectedSensors"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Sensör İstasyonları: 1"
+            android:textColor="#B0B0B0"
+            android:textSize="13sp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvConnectedUsers"
+            app:layout_constraintEnd_toStartOf="@id/btnBaseStationOptions" />
+
+        <ImageButton
+            android:id="@+id/btnBaseStationOptions"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_more"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Bağlantı Durumu ve İkonları -->
+        <LinearLayout
+            android:id="@+id/layoutConnectionIcons"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <TextView
+                android:id="@+id/tvConnectionStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bağlı"
+                android:textColor="#4CAF50"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginEnd="8dp" />
+
+            <ImageView
+                android:id="@+id/ivWifiIcon"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_wifi"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tvConnectionSeparator"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="4dp"
+                android:text="-"
+                android:textColor="#F44336"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+            <ImageView
+                android:id="@+id/ivEthernetIcon"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/ic_ethernet"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

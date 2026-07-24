@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mapFragment">
+
+    <fragment
+        android:id="@+id/mapFragment"
+        android:name="com.example.afetzlemesistemi.MapFragment"
+        android:label="Harita" />
+    <fragment
+        android:id="@+id/alertsFragment"
+        android:name="com.example.afetzlemesistemi.AlertsFragment"
+        android:label="Uyarılar" />
+    <fragment
+        android:id="@+id/devicesFragment"
+        android:name="com.example.afetzlemesistemi.DevicesFragment"
+        android:label="Cihazlar" />
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.afetzlemesistemi.SettingsFragment"
+        android:label="Ayarlar" />
+    <fragment
+        android:id="@+id/alertDetailFragment"
+        android:name="com.example.afetzlemesistemi.AlertDetailFragment"
+        android:label="Uyarı Detayları" />
+    <fragment
+        android:id="@+id/deviceDetailFragment"
+        android:name="com.example.afetzlemesistemi.DeviceDetailFragment"
+        android:label="Cihaz Detayları" />
+
+    <fragment
+        android:id="@+id/baseStationDetailFragment"
+        android:name="com.example.afetzlemesistemi.BaseStationDetailFragment"
+        android:label="Base Station Detayları" />
+</navigation>
